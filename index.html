@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gainoir</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Лоадер -->
+    <div id="loader">
+        <div class="loader-content">
+            <span class="loader-text">LOADING<span class="dots"></span></span>
+            <div class="loader-bar-container">
+                <div class="loader-bar-fill"></div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Скролер -->
+    <div class="progress-container">
+    <div class="progress-bar" id="myBar"></div>
+    </div>
+
+    <!-- Партікли -->
+    <canvas id="particle-canvas"></canvas>
+
+    <header id="main-header">
+        <nav class="container">
+            <div class="logo">GAINOIR<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="#hero">Start</a></li>
+                <li><a href="#services">Processing</a></li>
+                <li><a href="#manifestation">Manifesto</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="credits.html">Credits</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="#contact" class="btn-accent">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-progress-container">
+            <div id="headerScrollLine" class="header-progress-line"></div>
+        </div>
+
+    </header>
+
+    <main>
+        <section id="hero" class="container">
+            <div class="hero-content">
+                <span class="label-tech">01 // INITIALIZE</span>
+                <h1>Sound architecture in the modern era.</h1>
+                <p>High-fidelity mixing, mastering, songwriting and sound design tailored for heavy-hitting transients and deep textures.</p>
+                <div class="hero-cta">
+                    <a href="#" class="btn-primary">Order [BETA]</a>
+                    <a href="team.html" class="btn-ghost">Our Team</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="container">
+            <div class="section-header">
+                <h2>Services</h2>
+                <div class="fader-line"></div>
+            </div>
+            <div class="services-grid">
+                <div class="card">
+                    <span class="card-num">01</span>
+                    <h3>Mixing</h3>
+                    <p>Clarity, depth, and spatial positioning using hybrid analog/digital signal chains.</p>
+                </div>
+                <div class="card">
+                    <span class="card-num">02</span>
+                    <h3>Mastering</h3>
+                    <p>Final-stage polish ensuring translation across all playback systems.</p>
+                </div>
+                <div class="card">
+                    <span class="card-num">03</span>
+                    <h3>Sound Design</h3>
+                    <p>Custom synth programming and foley for film and interactive media.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section class="tools-section">
+        <h3 class="tools-title">// TRUSTED TOOLS</h3>
+        <div class="marquee">
+            <div class="marquee-content">
+                <span class="tool-item">FL STUDIO</span>
+                <span class="tool-item">FABFILTER</span>
+                <span class="tool-item">IZOTOPE</span>
+                <span class="tool-item">SOUNDTOYS</span>
+                <span class="tool-item">VALHALLA DSP</span>
+                <span class="tool-item">SERUM</span>
+                <span class="tool-item">NEURAL DSP</span>
+                <span class="tool-item">VITAL</span>
+                <span class="tool-item">FL STUDIO</span>
+                <span class="tool-item">FABFILTER</span>
+                <span class="tool-item">IZOTOPE</span>
+                <span class="tool-item">SOUNDTOYS</span>
+                <span class="tool-item">VALHALLA DSP</span>
+                <span class="tool-item">SERUM</span>
+                <span class="tool-item">NEURAL DSP</span>
+                <span class="tool-item">VITAL</span>
+            </div>
+        </div>
+    </section>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!-- Маніфест -->
+    <section class="protocol-section">
+        <div class="protocol-header">
+            <h2 class="protocol-title">// THE PROTOCOL</h2>
+            <p class="protocol-sub">CORE OPERATING PRINCIPLES</p>
+        </div>
+
+        <div id="manifestation">
+            
+        </div>
+
+        <div class="protocol-container">
+            <div class="protocol-box pos">
+                <div class="box-label">POSITIVE_INFLUENCE</div>
+                <ul class="protocol-list">
+                    <li>Listen before touching anything</li>
+                    <li>Work with references, not assumptions</li>
+                    <li>Respect dynamics and headroom</li>
+                    <li>Ask questions when unclear</li>
+                    <li>Commit to decisions</li>
+                    <li>Deliver revisions with intent</li>
+                    <li>Adapt process to the project</li>
+                    <li>Keep communication short & precise</li>
+                    <li>Treat sound as structure</li>
+                    <li>Stop when it sounds right</li>
+                </ul>
+            </div>
+
+            <div class="protocol-box neg">
+                <div class="box-label">SYSTEM_RESTRICTIONS</div>
+                <ul class="protocol-list">
+                    <li>Don't fix weak ideas with processing</li>
+                    <li>Don't chase loudness over clarity</li>
+                    <li>Don't copy references - translate</li>
+                    <li>Don't overprocess to impress</li>
+                    <li>Don't guess what "better" means</li>
+                    <li>Don't rush critical mix decisions</li>
+                    <li>Don't hide mistakes, correct them</li>
+                    <li>Don't add character where it breaks intent</li>
+                    <li>Don't deliver unfinished thinking</li>
+                    <li>Don't release what we won't sign</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Media -->
+    <section class="socials-section">
+        <div id="contact">
+            <div class="socials-container">
+                <a href="https://www.instagram.com/gainoir_team?igsh=N2NvbzExbGw5N2oz" class="social-link" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                    <span>INSTAGRAM</span>
+                </a>
+                <a href="https://t.me/gainoir" class="social-link" target="_blank">
+                    <i class="fab fa-telegram-plane"></i>
+                    <span>TELEGRAM</span>
+                </a>
+                <a href="https://discord.gg/gba7z4vVMS" class="social-link" target="_blank">
+                    <i class="fab fa-discord"></i>
+                    <span>DISCORD</span>
+                </a>
+                <a href="https://www.youtube.com/@Gainoir" class="social-link" target="_blank">
+                    <i class="fab fa-youtube"></i>
+                    <span>YOUTUBE</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="container">
+        <p>&copy; 2026 GAINOIR TEAM. ALL RIGHTS RESERVED.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

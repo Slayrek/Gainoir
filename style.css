@@ -1,0 +1,606 @@
+:root {
+    /* DAW-inspired Palette */
+    --bg-dark: #0a0a0a;
+    --bg-card: #141414;
+    --accent: #00ff88; /* Cyber-green accent */
+    --text-main: #e0e0e0;
+    --text-dim: #777;
+    --border: #222;
+    
+    /* Spacing & Rhythm */
+    --spacing-unit: 1.5rem;
+    --header-height: 80px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    font-family: 'Inter', -apple-system, sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* Лоадер */
+#loader {
+    position: fixed;
+    inset: 0;
+    background: #0a0a0a;
+    z-index: 10000;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    opacity: 1;
+    visibility: visible;
+    pointer-events: all;
+
+    transition: opacity 0.6s ease, visibility 0.6s ease;
+}
+
+#loader.loaded {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+
+.loader-content {
+    text-align: center;
+}
+
+.loader-text {
+    font-family: monospace;
+    font-size: 14px;
+    letter-spacing: 5px;
+    color: #fff;
+    display: block;
+    margin-bottom: 15px;
+}
+
+/* Анімація крапок */
+.dots::after {
+    content: '';
+    color: var(--accent);
+    animation: dots-animation 1.5s infinite;
+}
+
+@keyframes dots-animation {
+    0% { content: ''; }
+    25% { content: '.'; }
+    50% { content: '..'; }
+    75% { content: '...'; }
+}
+
+/* Смужка під текстом */
+.loader-bar-container {
+    width: 200px;
+    height: 2px;
+    background: rgba(255, 255, 255, 0.1);
+    margin: 0 auto;
+    position: relative;
+}
+
+.loader-bar-fill {
+    position: absolute;
+    height: 100%;
+    width: 0%;
+    background: var(--accent);
+    box-shadow: 0 0 10px var(--accent);
+    animation: progress-fill 2.5s forwards cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes progress-fill {
+    0% { width: 0%; }
+    100% { width: 100%; }
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-unit);
+}
+
+/* Base Button Styling for Links */
+.btn-primary, .btn-ghost {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    
+    /* Layout & Typography */
+    padding: 1rem 2rem;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    text-decoration: none;
+    transition: all 0.2s cubic-bezier(0.23, 1, 0.32, 1);
+    border: 1px solid transparent;
+    cursor: pointer;
+}
+
+/* Primary "Order" Style (The Main Action) */
+.btn-primary {
+    background-color: var(--accent);
+    color: #000;
+}
+
+.btn-primary:hover {
+    background-color: #fff; /* Shifts to white for a "high-voltage" feel */
+    transform: translateY(-2px);
+    box-shadow: 0 4px 20px rgba(0, 255, 136, 0.3);
+}
+
+/* Ghost "View Portfolio" Style (The Secondary Action) */
+.btn-ghost {
+    background-color: transparent;
+    color: var(--text-main);
+    border-color: var(--border);
+    margin-left: 1rem;
+}
+
+.btn-ghost:hover {
+    color: var(--accent);
+    border-color: var(--accent);
+    background-color: rgba(0, 255, 136, 0.05);
+}
+
+/* Active State (Hardware "Press" Feel) */
+.btn-primary:active, .btn-ghost:active {
+    transform: translateY(0);
+}
+
+/* Header & Blur Logic */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: var(--header-height);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    border-bottom: 1px solid transparent;
+}
+
+header.scrolled {
+    background: rgba(10, 10, 10, 0.7);
+    border-bottom: 1px solid var(--border);
+    /* The Blur Feature */
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.logo {
+    font-weight: 800;
+    letter-spacing: -1px;
+    font-size: 1.4rem;
+}
+
+.logo span { color: var(--accent); }
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-dim);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover { color: var(--accent); }
+
+/* Hero Section */
+#hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.label-tech {
+    color: var(--accent);
+    font-family: monospace;
+    font-size: 0.9rem;
+}
+
+h1 {
+    font-size: clamp(3rem, 8vw, 5rem);
+    line-height: 1.1;
+    margin: 1rem 0;
+    font-weight: 900;
+    max-width: 800px;
+}
+
+p {
+    max-width: 500px;
+    color: var(--text-dim);
+    margin-bottom: 2rem;
+}
+
+/* Services Cards */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin-top: 3rem;
+}
+
+.card {
+    background: var(--bg-card);
+    padding: 2.5rem;
+    border: 1px solid var(--border);
+    transition: border 0.3s ease;
+}
+
+.card:hover {
+    border-color: var(--accent);
+}
+
+.card-num {
+    color: var(--accent);
+    font-family: monospace;
+    display: block;
+    margin-bottom: 1rem;
+}
+
+/* Comparison UI */
+.comparison-ui {
+    background: #000;
+    border: 1px solid var(--border);
+    margin: 100px 0;
+    border-radius: 4px;
+}
+
+.ui-header {
+    padding: 10px 20px;
+    background: #1a1a1a;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.7rem;
+    font-family: monospace;
+}
+
+.comparison-display {
+    padding: 40px;
+    display: grid;
+    gap: 20px;
+}
+
+.wave-static {
+    height: 40px;
+    background: linear-gradient(90deg, #333 0%, #111 100%);
+    width: 100%;
+    margin-top: 10px;
+    position: relative;
+}
+
+.wave-static.active {
+    background: linear-gradient(90deg, var(--accent) 0%, #004422 100%);
+}
+
+footer {
+    padding: 100px 0 50px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: var(--text-dim);
+}
+
+/* Партікли */
+#particle-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1; /* Відправляємо на задній план */
+    pointer-events: none; /* Щоб мишка протикала канвас і клікала на кнопки */
+    background: var(--bg-dark); /* Фон такий самий як у сайту */
+}
+
+/* Список логотипів */
+.tools-section {
+    padding: 60px 0;
+    background: transparent;
+    overflow: hidden;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.tools-title {
+    font-family: 'Inter', sans-serif; /* або твій основний шрифт */
+    color: #00ff80; /* твій фірмовий колір */
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-align: center;
+    margin-bottom: 30px;
+    opacity: 0.7;
+}
+
+.marquee {
+    display: flex;
+    overflow: hidden;
+    user-select: none;
+    gap: 50px;
+}
+
+.marquee-content {
+    display: flex;
+    flex-shrink: 0;
+    gap: 80px; /* відстань між логотипами */
+    counter-reset: none;
+    animation: scroll 30s linear infinite;
+}
+
+.tool-item {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    opacity: 0.3;
+    transition: opacity 0.3s, color 0.3s;
+    cursor: default;
+    white-space: nowrap;
+}
+
+.tool-item:hover {
+    opacity: 1;
+    color: #00ff80;
+}
+
+/* Анімація руху */
+@keyframes scroll {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+
+/* Пауза при наведенні */
+.marquee:hover .marquee-content {
+    animation-play-state: paused;
+}
+
+/* Сошал медіа */
+.socials-section {
+    padding: 40px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    margin-top: 50px;
+}
+
+.socials-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.social-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.5); /* Напівпрозорий білий */
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    transition: all 0.3s ease;
+}
+
+.social-link i {
+    font-size: 18px;
+    transition: transform 0.3s ease;
+}
+
+/* Ефект при наведенні */
+.social-link:hover {
+    color: #00ff80; /* Твій зелений */
+    text-shadow: 0 0 10px rgba(0, 255, 128, 0.5);
+}
+
+.social-link:hover i {
+    transform: translateY(-3px);
+}
+
+/* Адаптив для мобільних */
+@media (max-width: 600px) {
+    .socials-container {
+        gap: 20px;
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* Скролер */
+/* Ширина всього скролбару */
+::-webkit-scrollbar {
+    width: 6px; /* Робимо його дуже тонким */
+    background-color: #050505; /* Колір доріжки (майже чорний) */
+}
+
+/* Доріжка, по якій рухається повзунок */
+::-webkit-scrollbar-track {
+    background: #050505;
+    border-left: 1px solid rgba(0, 255, 128, 0.05); /* Ледь помітна лінія-розділювач */
+}
+
+/* Сам повзунок (thumb) */
+::-webkit-scrollbar-thumb {
+    background: #00ff80; /* Твій фірмовий зелений */
+    border-radius: 0px; /* Квадратний стиль виглядає більш технічно */
+    box-shadow: 0 0 10px rgba(0, 255, 128, 0.5); /* Неонове світіння */
+}
+
+/* Ефект при наведенні на повзунок */
+::-webkit-scrollbar-thumb:hover {
+    background: #00cc66; /* Трохи темніший при взаємодії */
+    box-shadow: 0 0 15px rgba(0, 255, 128, 0.8);
+}
+
+/* Для Firefox (у нього обмежені можливості стилізації) */
+* {
+    scrollbar-width: thin;
+    scrollbar-color: #00ff80 #050505;
+}
+
+.manifesto-section {
+    padding: 100px 20px;
+    background: rgba(0, 0, 0, 0.4);
+    border-top: 2px solid #00ff80;
+    border-bottom: 2px solid #00ff80;
+    margin: 80px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Ефект скануючої лінії на фоні */
+.manifesto-section::after {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: linear-gradient(0deg, transparent 0%, rgba(0, 255, 128, 0.05) 50%, transparent 100%);
+    background-size: 100% 200%;
+    animation: scan 4s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes scan {
+    0% { background-position: 0% -100%; }
+    100% { background-position: 0% 100%; }
+}
+
+/* Маніфест */
+.protocol-section {
+    padding: 80px 5%;
+    background: #080808; /* Чистий колір без прозорості легший для рендеру */
+    border-top: 1px solid rgba(119, 119, 119, 0.2);
+    border-bottom: 1px solid rgba(119, 119, 119, 0.2);
+}
+
+.protocol-header {
+    text-align: left;
+    margin-bottom: 40px;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.protocol-title {
+    color: #00ff80;
+    font-size: 24px;
+    letter-spacing: 4px;
+    margin: 0;
+}
+
+.protocol-sub {
+    font-size: 10px;
+    color: #555;
+    letter-spacing: 2px;
+}
+
+.protocol-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.protocol-box {
+    border: 1px solid #1a1a1a;
+    padding: 25px;
+    position: relative;
+    transition: border-color 0.3s ease;
+}
+
+.box-label {
+    position: absolute;
+    top: -10px;
+    left: 20px;
+    background: #080808;
+    padding: 0 10px;
+    font-family: monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.pos { border-left: 3px solid #00ff80; }
+.pos .box-label { color: #00ff80; }
+
+.neg { border-left: 3px solid #333; }
+.neg .box-label { color: #555; }
+
+.protocol-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.protocol-list li {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #888;
+    border-bottom: 1px solid rgba(255,255,255,0.03);
+    padding: 8px 0;
+}
+
+/* Мінімальний ховер, який не ламає FPS */
+.protocol-box:hover {
+    border-color: rgba(0, 255, 128, 0.4);
+}
+
+.protocol-box:hover li {
+    color: #eee;
+}
+
+@media (max-width: 600px) {
+    .protocol-section { padding: 40px 20px; }
+}
+
+/* Контейнер для лінії під шапкою */
+.header-progress-container {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: rgba(255, 255, 255, 0.05); /* Ледь помітна підкладка */
+    overflow: hidden;
+}
+
+/* Сама лінія заповнення */
+.header-progress-line {
+    height: 100%;
+    width: 0%; /* Початковий стан */
+    background: var(--accent); /* Твій зелений колір */
+    box-shadow: 0 0 15px var(--accent);
+    transition: width 0.1s ease-out;
+}
+
+/* Коли хедер "scrolled", можна зробити лінію яскравішою */
+header.scrolled .header-progress-line {
+    box-shadow: 0 0 20px var(--accent);
+}

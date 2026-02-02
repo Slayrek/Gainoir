@@ -1,0 +1,34 @@
+/* Додаткові стилі для кредітсів */
+.credits-text {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--text-main);
+    margin-bottom: 20px;
+}
+
+.credits-text strong {
+    color: var(--accent);
+    letter-spacing: 1px;
+}
+
+/* Стилізація списку в кредітсах для більшої "технічності" */
+.protocol-box .protocol-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: monospace;
+    font-size: 12px;
+}
+
+/* Ховер ефект саме для цієї секції, щоб підсвітити "людський фактор" */
+.protocol-box.pos:hover .credits-text {
+    color: #fff;
+    transition: color 0.3s ease;
+}
+
+/* Для мобілок - робимо колонки рівномірними */
+@media (max-width: 900px) {
+    .protocol-container {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gainoir | Credits</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="credits.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Лоадер -->
+    <div id="loader">
+        <div class="loader-content">
+            <span class="loader-text">LOADING<span class="dots"></span></span>
+            <div class="loader-bar-container">
+                <div class="loader-bar-fill"></div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Скролер -->
+    <div class="progress-container">
+    <div class="progress-bar" id="myBar"></div>
+    </div>
+
+    <!-- Партікли -->
+    <canvas id="particle-canvas"></canvas>
+
+    <header id="main-header">
+        <nav class="container">
+            <div class="logo">GAINOIR<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Main page</a></li>
+                <li><a href="#services">Processing</a></li>
+                <li><a href="#manifestation">Manifesto</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="credits.html">Credits</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="#contact" class="btn-accent">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-progress-container">
+            <div id="headerScrollLine" class="header-progress-line"></div>
+        </div>
+    </header>
+
+    <main>
+        <section class="protocol-section">
+            <div class="protocol-header">
+                <h2 class="protocol-title">// CREDITS</h2>
+                <p class="protocol-sub">INTERNAL SYSTEM LOGS & CREDITS</p>
+            </div>
+
+            <div class="protocol-container">
+                <div class="protocol-box pos">
+                    <div class="box-label">DEVELOPMENT_NOTES</div>
+                    <p class="credits-text">
+                        Built by a small team that writes music, builds systems, and makes late-night decisions. 
+                        Music, sound design, composition, mixing, mastering, development, and everything in between were done in-house. 
+                        No templates were harmed, no shortcuts were taken.
+                    </p>
+                    <ul class="protocol-list">
+                        <li><span class="label-tech">STATUS:</span> Humans, not presets</li>
+                        <li><span class="label-tech">APPROACH:</span> Decisions over trends</li>
+                        <li><span class="label-tech">ORIGIN:</span> Assemble. Overthink. Ship.</li>
+                    </ul>
+                </div>
+
+                <div class="protocol-box neg">
+                    <div class="box-label">RESOURCE_MONITOR</div>
+                    <ul class="protocol-list">
+                        <li>Playlists: <span style="color: #fff;">LARGE_SCALE</span></li>
+                        <li>Sleep schedule: <span style="color: #ff4d4d;">UNDEFINED</span></li>
+                        <li>Coffee stability: <span style="color: #ffcc00;">UNSTABLE</span></li>
+                        <li>Overthinking: <span style="color: var(--accent);">DETECTED</span></li>
+                        <li>Project state: <span style="color: var(--accent);">SHIPPED_ANYWAY</span></li>
+                    </ul>
+                </div>
+
+                <div class="protocol-box pos">
+                    <div class="box-label">MORAL_SUPPORT_UNIT</div>
+                    <p class="credits-text" style="font-style: italic;">
+                        "Also involved: a cat named <strong>Brandy</strong> so, this is her message that she wrote when we was started this project: *///*, providing moral support, quality control, and occasional keyboard supervision."
+                    </p>
+                    <div style="margin-top: 15px; font-size: 10px; color: #555; font-family: monospace;">
+                        // UNIT_TYPE: FELINE_SUPERVISOR<br>
+                        // STATUS: ACTIVE
+                    </div>
+                </div>
+            </div>
+</section>
+    </main>
+
+    <!-- Social Media -->
+    <section class="socials-section">
+        <div id="contact">
+            <div class="socials-container">
+                <a href="https://www.instagram.com/gainoir_team?igsh=N2NvbzExbGw5N2oz" class="social-link" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                    <span>INSTAGRAM</span>
+                </a>
+                <a href="https://t.me/gainoir" class="social-link" target="_blank">
+                    <i class="fab fa-telegram-plane"></i>
+                    <span>TELEGRAM</span>
+                </a>
+                <a href="https://discord.gg/gba7z4vVMS" class="social-link" target="_blank">
+                    <i class="fab fa-discord"></i>
+                    <span>DISCORD</span>
+                </a>
+                <a href="https://www.youtube.com/@Gainoir" class="social-link" target="_blank">
+                    <i class="fab fa-youtube"></i>
+                    <span>YOUTUBE</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="container">
+        <p>&copy; 2026 GAINOIR TEAM. ALL RIGHTS RESERVED.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="credits.js"></script>
+</body>
+</html>

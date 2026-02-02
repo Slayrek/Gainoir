@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gainoir | FAQ</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="faq.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Лоадер -->
+    <div id="loader">
+        <div class="loader-content">
+            <span class="loader-text">LOADING<span class="dots"></span></span>
+            <div class="loader-bar-container">
+                <div class="loader-bar-fill"></div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Скролер -->
+    <div class="progress-container">
+    <div class="progress-bar" id="myBar"></div>
+    </div>
+
+    <!-- Партікли -->
+    <canvas id="particle-canvas"></canvas>
+
+    <header id="main-header">
+        <nav class="container">
+            <div class="logo">GAINOIR<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Main page</a></li>
+                <li><a href="#services">Processing</a></li>
+                <li><a href="#manifestation">Manifesto</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="credits.html">Credits</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="#contact" class="btn-accent">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-progress-container">
+            <div id="headerScrollLine" class="header-progress-line"></div>
+        </div>
+    </header>
+
+    <main>
+        <section class="protocol-section" id="faq-system">
+            <div class="protocol-header">
+                <h2 class="protocol-title">// SYSTEM_QUERY // FAQ</h2>
+                <p class="protocol-sub">COMMON INQUIRIES & OPERATIONAL PROCEDURES</p>
+            </div>
+
+            <div class="faq-container">
+                <div class="faq-item protocol-box neg" onclick="toggleFAQ(this)">
+                    <div class="box-label">QUERY_01 // CORE</div>
+                    <div class="faq-question">What exactly does your team do?</div>
+                    <div class="faq-answer">
+                        <p>Practically any work related to sound: mixing, custom production from scratch, mastering, demo evaluation, and more.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item protocol-box neg" onclick="toggleFAQ(this)">
+                    <div class="box-label">QUERY_02 // CLIENTS</div>
+                    <div class="faq-question">Who is your typical client?</div>
+                    <div class="faq-answer">
+                        <p>Anyone who values precision and is determined to achieve a high-end result.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item protocol-box neg" onclick="toggleFAQ(this)">
+                    <div class="box-label">QUERY_03 // STRUCTURE</div>
+                    <div class="faq-question">Are you a studio or independent specialists?</div>
+                    <div class="faq-answer">
+                        <p>We are a dedicated engineering team with our own private studio facility.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item protocol-box neg" onclick="toggleFAQ(this)">
+                    <div class="box-label">QUERY_04 // GENRES</div>
+                    <div class="faq-question">Which genres do you specialize in?</div>
+                    <div class="faq-answer">
+                        <p>We work across all spectrums, but our primary expertise lies in Trap, Modern R&B, and Modern Metal.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item protocol-box neg" onclick="toggleFAQ(this)">
+                    <div class="box-label">QUERY_05 // VISION</div>
+                    <div class="faq-question">Do you adapt to the client's vision and references?</div>
+                    <div class="faq-answer">
+                        <p>This is our core focus. We believe references are vital for a successful outcome. While we have a distinct signature style, it is always tuned to amplify the client's intent.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item protocol-box neg" onclick="toggleFAQ(this)">
+                    <div class="box-label">QUERY_06 // SERVICES</div>
+                    <div class="faq-question">Can I order individual services or full projects?</div>
+                    <div class="faq-answer">
+                        <p>Both. Any service can be ordered separately. Full details, pricing, and ordering instructions are available in our <a href="#" class="accent-text">Telegram channel</a>.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item protocol-box neg" onclick="toggleFAQ(this)">
+                    <div class="box-label">QUERY_07 // INVOLVEMENT</div>
+                    <div class="faq-question">How involved will I be in the process?</div>
+                    <div class="faq-answer">
+                        <p>Maximum involvement. Almost every step taken by our producers is shared with the client for feedback and synchronization.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item protocol-box neg" onclick="toggleFAQ(this)">
+                    <div class="box-label">QUERY_08 // WORKFLOW</div>
+                    <div class="faq-question">What does the typical workflow look like?</div>
+                    <div class="faq-answer">
+                        <p>It depends on the task. A demo evaluation might be handled by the first available producer. A "from scratch" project passes through all 3 producers and their respective stages. Everything is coordinated with your lead producer.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item protocol-box neg" onclick="toggleFAQ(this)">
+                    <div class="box-label">QUERY_09 // TIMELINE</div>
+                    <div class="faq-question">How long does a project usually take?</div>
+                    <div class="faq-answer">
+                        <p>Variable. It depends strictly on the complexity of the genre and the specific project requirements.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item protocol-box neg" onclick="toggleFAQ(this)">
+                    <div class="box-label">QUERY_10 // LOCATION</div>
+                    <div class="faq-question">Do you work remotely or offline?</div>
+                    <div class="faq-answer">
+                        <p>Client interaction is handled Online. The actual production and engineering take place Offline in our studio.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item protocol-box neg" onclick="toggleFAQ(this)">
+                    <div class="box-label">QUERY_11 // UNIQUE</div>
+                    <div class="faq-question">What makes your approach different?</div>
+                    <div class="faq-answer">
+                        <p>We do everything possible to ensure you love the result, the sound, and the experience enough to return. Your satisfaction is our primary metric.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item protocol-box neg" onclick="toggleFAQ(this)">
+                    <div class="box-label">QUERY_12 // TECH</div>
+                    <div class="faq-question">Do you use AI tools or presets?</div>
+                    <div class="faq-answer">
+                        <p>AI is strictly forbidden in our workflow. Templates? Only if they serve as client-provided references for custom songwriting to match a specific vibe.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item protocol-box neg" onclick="toggleFAQ(this)">
+                    <div class="box-label">QUERY_13 // FEEDBACK</div>
+                    <div class="faq-question">How do you handle revisions?</div>
+                    <div class="faq-answer">
+                        <p>We are client-oriented and friendly. We welcome constructive and honest feedback. Professional growth requires honest critique.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item protocol-box neg" onclick="toggleFAQ(this)">
+                    <div class="box-label">QUERY_14 // PREREQUISITES</div>
+                    <div class="faq-question">What do you need from me to start?</div>
+                    <div class="faq-answer">
+                        <p>There is a specific order form template in our <a href="#" class="accent-text">Telegram channel</a> that outlines everything required.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item protocol-box neg" onclick="toggleFAQ(this)">
+                    <div class="box-label">QUERY_15 // PRICING</div>
+                    <div class="faq-question">How is the cost calculated?</div>
+                    <div class="faq-answer">
+                        <p>Services are cumulative. The first 3 revisions are free; subsequent edits incur a small fee.</p>
+                        <div class="log-line" style="margin-top: 10px; font-family: monospace; font-size: 11px;">
+                            FORMULA: [S1 + S2 + S3] + [R1:0 + R2:0 + R3:0] + [R4:COST] = TOTAL_COST
+                        </div>
+                        <p style="margin-top:10px;"><strong>Payment Policy:</strong> 50% upfront deposit, remaining 50% upon final delivery to the happy buyer.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item protocol-box neg" onclick="toggleFAQ(this)">
+                    <div class="box-label">QUERY_16 // EXPERIMENTAL</div>
+                    <div class="faq-question">Do you take on experimental projects?</div>
+                    <div class="faq-answer">
+                        <p>Absolutely! We love exploring new frontiers. Botanical ambient? Let's do it. Techno? Let's go!</p>
+                    </div>
+                </div>
+
+                <div class="faq-item protocol-box neg" onclick="toggleFAQ(this)">
+                    <div class="box-label">QUERY_17 // DELIVERY</div>
+                    <div class="faq-question">What formats and platforms do you deliver for?</div>
+                    <div class="faq-answer">
+                        <p>We adjust LUFS levels specifically for each streaming platform. You receive individual files for each service.</p>
+                        <code style="font-size: 11px; color: var(--accent);">Format: SPOTIFY_song_name.ext</code>
+                    </div>
+                </div>
+
+                <div class="faq-item protocol-box neg" onclick="toggleFAQ(this)">
+                    <div class="box-label">QUERY_18 // QUALITY_CONTROL</div>
+                    <div class="faq-question">How do you ensure consistent quality?</div>
+                    <div class="faq-answer">
+                        <p>Via our 50/50 system. After the deposit, we create a first demo. You see the direction, we finalize the result, and only then you complete the payment. This keeps everyone protected.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item protocol-box neg" onclick="toggleFAQ(this)">
+                    <div class="box-label">QUERY_19 // RESTRICTIONS</div>
+                    <div class="faq-question">Are there projects you refuse to work on?</div>
+                    <div class="faq-answer">
+                        <p>Yes. We do not accept projects involving immoral themes, specifically those promoting Nazism, Fascism, Racism, or other unacceptable ideologies.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item protocol-box neg" onclick="toggleFAQ(this)">
+                    <div class="box-label">QUERY_20 // AFTERMATH</div>
+                    <div class="faq-question">What should I expect after project completion?</div>
+                    <div class="faq-answer">
+                        <p>Nothing less than exceptional work! :D</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Social Media -->
+    <section class="socials-section">
+        <div id="contact">
+            <div class="socials-container">
+                <a href="https://www.instagram.com/gainoir_team?igsh=N2NvbzExbGw5N2oz" class="social-link" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                    <span>INSTAGRAM</span>
+                </a>
+                <a href="https://t.me/gainoir" class="social-link" target="_blank">
+                    <i class="fab fa-telegram-plane"></i>
+                    <span>TELEGRAM</span>
+                </a>
+                <a href="https://discord.gg/gba7z4vVMS" class="social-link" target="_blank">
+                    <i class="fab fa-discord"></i>
+                    <span>DISCORD</span>
+                </a>
+                <a href="https://www.youtube.com/@Gainoir" class="social-link" target="_blank">
+                    <i class="fab fa-youtube"></i>
+                    <span>YOUTUBE</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="container">
+        <p>&copy; 2026 GAINOIR TEAM. ALL RIGHTS RESERVED.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="faq.js"></script>
+</body>
+</html>

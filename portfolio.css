@@ -1,0 +1,246 @@
+
+/* Text */
+.portfolio-intro {
+    padding-top: 120px; /* Великий відступ від попередньої секції або хедера */
+    padding-bottom: 40px;
+}
+
+.portfolio-title {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 900;
+    letter-spacing: -2px;
+    margin: 15px 0;
+    text-transform: uppercase;
+}
+
+.portfolio-title span {
+    color: var(--accent);
+}
+
+.portfolio-description {
+    max-width: 600px;
+    color: var(--text-dim);
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    border-left: 2px solid var(--border);
+    padding-left: 20px;
+}
+
+/* Downloads Section - Ultra Minimal */
+.downloads-section {
+    padding: 100px 0;
+    border-top: 1px solid var(--border);
+}
+
+.downloads-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 0; /* Прибираємо відступи, щоб зробити сітку з ліній */
+    border-top: 1px solid var(--border);
+    border-left: 1px solid var(--border);
+}
+
+.download-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px;
+    text-decoration: none;
+    border-right: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    transition: all 0.2s ease;
+}
+
+/* Ефект при наведенні - тільки легка зміна кольору тексту та іконки */
+.download-card:hover {
+    background: rgba(0, 255, 136, 0.02);
+}
+
+.download-card:hover .dl-name {
+    color: var(--accent);
+}
+
+.dl-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.dl-name {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    color: var(--text-main);
+    letter-spacing: 1px;
+    transition: color 0.2s ease;
+}
+
+.dl-size {
+    font-family: var(--font-mono);
+    font-size: 0.6rem;
+    color: var(--text-dim);
+    margin-top: 4px;
+    text-transform: uppercase;
+}
+
+.dl-icon {
+    font-size: 1rem;
+    color: var(--text-dim);
+    opacity: 0.5;
+    transition: all 0.2s ease;
+}
+
+.download-card:hover .dl-icon {
+    opacity: 1;
+    color: var(--accent);
+    transform: translateY(2px); /* Легкий рух вниз при наведенні */
+}
+
+/* Мобільна версія - одна колонка */
+@media (max-width: 600px) {
+    .downloads-grid {
+        border-left: none;
+    }
+    .download-card {
+        border-left: 1px solid var(--border);
+    }
+}
+
+/* Player */
+/* Центрування та загальні стилі */
+#playlist-container {
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Центрування всіх плеєрів */
+    gap: 30px;
+}
+
+.gainoir-plugin-player {
+    background: #0d0d0d;
+    border: 1px solid var(--border);
+    max-width: 900px;
+    width: 100%;
+    margin: 0 auto;
+    font-family: var(--font-mono);
+}
+
+/* Шапка плеєра */
+.plugin-header {
+    background: #161b22;
+    padding: 8px 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 1px solid var(--border);
+}
+
+.signal-led {
+    width: 8px;
+    height: 8px;
+    background: #00ff88;
+    transition: all 0.3s ease;
+}
+
+.signal-led.active {
+    background: var(--accent);
+    box-shadow: 0 0 10px var(--accent);
+}
+
+.plugin-name {
+    font-size: 10px;
+    color: var(--text-dim);
+    letter-spacing: 1px;
+}
+
+/* Основна панель */
+.plugin-main {
+    display: grid;
+    grid-template-columns: 80px 1fr 120px;
+    align-items: center;
+    gap: 25px;
+    padding: 25px;
+}
+
+/* Кнопка */
+.transport-btn {
+    background: transparent;
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    height: 60px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.2s ease;
+}
+
+.transport-btn:hover {
+    background: var(--accent);
+    color: #000;
+}
+
+/* Прогрес-бар (Scrubber) */
+.time-readout {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    margin-bottom: 8px;
+}
+
+.scrubber-bar {
+    height: 12px; /* Збільшена висота */
+    background: #1a1a1a;
+    border: 1px solid #333;
+    cursor: pointer;
+    position: relative;
+}
+
+/* Збільшуємо зону кліку */
+.scrubber-bar::after {
+    content: '';
+    position: absolute;
+    top: -10px; bottom: -10px; left: 0; right: 0;
+}
+
+.scrubber-fill {
+    height: 100%;
+    background: var(--accent);
+    width: 0%;
+    box-shadow: 0 0 10px var(--accent);
+}
+
+/* Гучність */
+.gain-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    border-left: 1px solid var(--border);
+    padding-left: 15px;
+}
+
+.knob-label { font-size: 9px; color: var(--text-dim); }
+
+.slider-wrapper input[type="range"] {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 100px;
+    height: 2px;
+    background: #333;
+}
+
+.slider-wrapper input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 10px;
+    height: 16px;
+    background: var(--accent);
+    border: 1px solid #000;
+    cursor: pointer;
+}
+
+.slider-wrapper input[type="range"]::-moz-range-thumb {
+    width: 10px;
+    height: 16px;
+    background: var(--accent);
+    border-radius: 0;
+    cursor: pointer;
+}

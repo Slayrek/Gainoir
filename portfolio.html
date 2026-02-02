@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gainoir | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="portfolio.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Лоадер -->
+    <div id="loader">
+        <div class="loader-content">
+            <span class="loader-text">LOADING<span class="dots"></span></span>
+            <div class="loader-bar-container">
+                <div class="loader-bar-fill"></div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Скролер -->
+    <div class="progress-container">
+    <div class="progress-bar" id="myBar"></div>
+    </div>
+
+    <!-- Партікли -->
+    <canvas id="particle-canvas"></canvas>
+
+    <header id="main-header">
+        <nav class="container">
+            <div class="logo">GAINOIR<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Main page</a></li>
+                <li><a href="#services">Processing</a></li>
+                <li><a href="#manifestation">Manifesto</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="credits.html">Credits</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="#contact" class="btn-accent">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-progress-container">
+            <div id="headerScrollLine" class="header-progress-line"></div>
+        </div>
+
+    </header>
+
+    <!-- Main -->
+    <main>
+
+        <!-- Portfolio text -->
+        <section class="portfolio-intro">
+            <div class="container">
+                <div class="label-tech">PROJECT_ARCHIVE // 2026</div>
+                <h2 class="portfolio-title">SELECTED WORK<span>.</span></h2>
+                <p class="portfolio-description">
+                    This is our portfolio — a curated selection of tracks that have gone through the full Gainoir production cycle.
+                    From songwriting to final mastering. 
+                    Each track reflects our approach to sound and our production philosophy.
+                </p>
+            </div>
+        </section>
+
+        <!-- Music player -->
+        <div id="playlist-container"></div>
+
+        <!-- Download songs -->
+        <section class="downloads-section">
+            <div class="container">
+                <div class="label-tech">STU_FILES // CLOUD_STORAGE</div>
+                <h2 class="section-title-sm">ASSETS FOR DOWNLOAD</h2>
+                
+                <div class="downloads-grid">
+                    <a href="music/Karma.mp3" download class="download-card">
+                        <div class="dl-info">
+                            <span class="dl-name">KARMA</span>
+                            <span class="dl-size">11.6 MB</span>
+                        </div>
+                        <div class="dl-icon">↓</div>
+                    </a>
+
+                    <a href="music/WorshipToMe.mp3" download class="download-card">
+                        <div class="dl-info">
+                            <span class="dl-name">WORSHIP TO ME</span>
+                            <span class="dl-size">8.34 MB</span>
+                        </div>
+                        <div class="dl-icon">↓</div>
+                    </a>
+
+                    <a href="music/DownLow.mp3" download class="download-card">
+                        <div class="dl-info">
+                            <span class="dl-name">DOWN LOW</span>
+                            <span class="dl-size">7.02 MB</span>
+                        </div>
+                        <div class="dl-icon">↓</div>
+                    </a>
+
+                    <a href="music/Twinkle.mp3" download class="download-card">
+                        <div class="dl-info">
+                            <span class="dl-name">TWINKLE</span>
+                            <span class="dl-size">8.65 MB</span>
+                        </div>
+                        <div class="dl-icon">↓</div>
+                    </a>
+
+                    <a href="music/StopGra.mp3" download class="download-card">
+                        <div class="dl-info">
+                            <span class="dl-name">СТОП ГРА</span>
+                            <span class="dl-size">9.15 MB</span>
+                        </div>
+                        <div class="dl-icon">↓</div>
+                    </a>
+
+                    <a href="music/VelvetStatic.mp3" download class="download-card">
+                        <div class="dl-info">
+                            <span class="dl-name">VELVET STATIC</span>
+                            <span class="dl-size">4.47 MB</span>
+                        </div>
+                        <div class="dl-icon">↓</div>
+                    </a>
+
+                    <a href="music/Innocence.mp3" download class="download-card">
+                        <div class="dl-info">
+                            <span class="dl-name">INNOCENCE</span>
+                            <span class="dl-size">4.72 MB</span>
+                        </div>
+                        <div class="dl-icon">↓</div>
+                    </a>
+
+                    <a href="music/Nivoria.mp3" download class="download-card">
+                        <div class="dl-info">
+                            <span class="dl-name">NIVORIA</span>
+                            <span class="dl-size">6.49 MB</span>
+                        </div>
+                        <div class="dl-icon">↓</div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Social Media -->
+    <section class="socials-section">
+        <div id="contact">
+            <div class="socials-container">
+                <a href="https://www.instagram.com/gainoir_team?igsh=N2NvbzExbGw5N2oz" class="social-link" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                    <span>INSTAGRAM</span>
+                </a>
+                <a href="https://t.me/gainoir" class="social-link" target="_blank">
+                    <i class="fab fa-telegram-plane"></i>
+                    <span>TELEGRAM</span>
+                </a>
+                <a href="https://discord.gg/gba7z4vVMS" class="social-link" target="_blank">
+                    <i class="fab fa-discord"></i>
+                    <span>DISCORD</span>
+                </a>
+                <a href="https://www.youtube.com/@Gainoir" class="social-link" target="_blank">
+                    <i class="fab fa-youtube"></i>
+                    <span>YOUTUBE</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="container">
+        <p>&copy; 2026 GAINOIR TEAM. ALL RIGHTS RESERVED.</p>
+    </footer>
+
+    <script src="portfolio.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gainoir | Team</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="team.css">
+    <link rel="stylesheet" href="font-awesome.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    
+    <!-- Лоадер -->
+    <div id="loader">
+        <div class="loader-content">
+            <span class="loader-text">LOADING<span class="dots"></span></span>
+            <div class="loader-bar-container">
+                <div class="loader-bar-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Скролер -->
+    <div class="progress-container">
+        <div class="progress-bar" id="myBar"></div>
+    </div>
+
+    <!-- Партікли -->
+    <canvas id="particle-canvas"></canvas>
+
+    <header id="main-header">
+
+        <nav class="container">
+            <div class="logo">GAINOIR<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Main page</a></li>
+                <li><a href="#services">Processing</a></li>
+                <li><a href="#manifestation">Manifesto</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="credits.html">Credits</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="#contact" class="btn-accent">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-progress-container">
+            <div id="headerScrollLine" class="header-progress-line"></div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="intro-block">
+            <span class="label-tech">SYSTEM // PERSONNEL</span>
+            <h1 class="split-header">The Specialist Network.</h1>
+            <p>Every project is routed through dedicated specialists. Precision-driven production from initial composition to final loudness optimization.</p>
+        </section>
+
+        <section class="team-grid">
+            
+            <article class="team-card" data-member="odtte">
+                <div class="image-wrapper">
+                    <img src="pics/odtte.jpg" alt="Odtte" class="specialist-img">
+                    <div class="card-overlay"></div>
+                </div>
+                <div class="card-meta">
+                    <span class="role-id">01 / SONG WRITING</span>
+                    <h2>Odtte</h2>
+                    <p class="role-desc">Song writing</p>
+                </div>            
+                <section class="details-section">
+                    <div class="detail-block" id="bio-odtte">
+                        <div class="detail-header">
+                            <span class="label-tech">LOG_FILE_01.TXT</span>
+                            <h3>LIFE RULE // Odtte</h3>
+                        </div>
+                        <div class="detail-content">
+                            <div class="detail-column">
+                                <h4>Song writing</h4>
+                                <p>If you didn't earn the fame, work hard enough that no one can tell.</p>
+                            </div>
+                            <div class="detail-column">
+                                <h4>Influences</h4>
+                                <p>Nils Frahm, Rival Consoles, Floating Points. Focused on the intersection of organic textures and digital precision.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </article>
+
+
+            <article class="team-card" data-member="nivoria">
+                <div class="image-wrapper">
+                    <img src="pics/nivoria.jpg" alt="Nivoria" class="specialist-img">
+                    <div class="card-overlay"></div>
+                </div>
+                <div class="card-meta">
+                    <span class="role-id">02 / PROCESSING</span>
+                    <h2>Nivoria</h2>
+                    <p class="role-desc">Mix engineer.</p>
+                </div>
+                <section class="details-section"><div class="detail-block" id="bio-nivoria">
+                        <div class="detail-header">
+                            <span class="label-tech">LOG_FILE_02.TXT</span>
+                            <h3>LIFE RULE // Nivoria</h3>
+                        </div>
+                        <div class="detail-content">
+                            <div class="detail-column">
+                                <h4>Mix Engineer</h4>
+                                <p>Be yourself. Only those who need the real you will accept you.</p>
+                            </div>
+                            <div class="detail-column">
+                                <h4>Influences</h4>
+                                <p>Serban Ghenea, Tchad Blake. Hybrid workflows combining vintage outboard gear with modern DSP algorithms.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </article>
+
+            <article class="team-card" data-member="vesna">
+                <div class="image-wrapper">
+                    <img src="pics/vesna.png" alt="Vesna" class="specialist-img">
+                    <div class="card-overlay"></div>
+                </div>
+                <div class="card-meta">
+                    <span class="role-id">03 / FINALIZATION</span>
+                    <h2>Vesna</h2>
+                    <p class="role-desc">Mastering engineer.</p>
+                </div>
+                <section class="details-section"><div class="detail-block" id="bio-nivoria"></div>
+                <div class="detail-block" id="bio-vesna">
+                    <div class="detail-header">
+                        <span class="label-tech">LOG_FILE_03.TXT</span>
+                        <h3>LIFE RULE // Vesna</h3>
+                    </div>
+                    <div class="detail-content">
+                        <div class="detail-column">
+                            <h4>Mastering</h4>
+                            <p>Fight for how you're treated. It matters more than you think.</p>
+                        </div>
+                        <div class="detail-column">
+                            <h4>Influences</h4>
+                            <p>Bob Katz, Mandy Parnell. Pursuit of the perfect loudness-to-dynamic ratio for club-ready systems.</p>
+                        </div>
+                    </div>
+                </div>
+                </section>
+            </article>
+        </section>
+    </main>
+
+    <!-- Our History -->
+    <section class="protocol-section">
+        <div class="protocol-header">
+            <h2 class="protocol-title">// SYSTEM ORIGIN</h2>
+            <p class="protocol-sub">FORMATION AND RESTRUCTURING LOGS</p>
+        </div>
+
+        <div class="protocol-container">
+            <div class="protocol-box pos">
+                <div class="box-label">ARCHIVE_PHASE_01</div>
+                <ul class="protocol-list">
+                    <li>Initial quartet formation: <b>Forlorna</b></li>
+                    <li>Strategic sound synthesis and collaborative growth</li>
+                    <li>System disruption: Account block Vesna</li>
+                    <li>Core members remained operational despite loss</li>
+                </ul>
+            </div>
+
+            <div class="protocol-box pos">
+                <div class="box-label">TRANSITION_PHASE_02</div>
+                <ul class="protocol-list">
+                    <li>Identity evolution: <b>ASH (Angels Still Hear)</b></li>
+                    <li>Continuation of the musical legacy</li>
+                    <li>Architecture preserved, vision expanded</li>
+                    <li>Entering a new era of audio manifestation</li>
+                </ul>
+            </div>
+
+            <div class="protocol-box pos">
+                <div class="box-label">DEPLOYMENT_PHASE_03</div>
+                <ul class="protocol-list">
+                    <li>Reconnection: <b>Vesna returns to active duty</b></li>
+                    <li>Foundation of <b>GAINOIR</b> // 31.01.2026</li>
+                    <li>Side-project specialized in professional services</li>
+                    <li><a href="index.html" style="color: #00ff80; text-decoration: none;">Link: [ACCESS_SERVICES_CATALOG]</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="protocol-header" style="margin-top: 40px; border-left: 1px solid #1a1a1a; padding-left: 20px;">
+            <p style="font-size: 14px; color: #888; max-width: 800px;">
+                We are not just a band that gave up - we are a team that went through critical system errors and became stronger. 
+                <b>GAINOIR</b> is the result of our shared experience. We hope for the support of our young and stylish team. 
+                We will be happy for your orders and new challenges.
+            </p>
+        </div>
+    </section>
+
+    <!-- Social Media -->
+    <section class="socials-section">
+        <div id="contact">
+            <div class="socials-container">
+                <a href="https://www.instagram.com/gainoir_team?igsh=N2NvbzExbGw5N2oz" class="social-link" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                    <span>INSTAGRAM</span>
+                </a>
+                <a href="https://t.me/gainoir" class="social-link" target="_blank">
+                    <i class="fab fa-telegram-plane"></i>
+                    <span>TELEGRAM</span>
+                </a>
+                <a href="https://discord.gg/gba7z4vVMS" class="social-link" target="_blank">
+                    <i class="fab fa-discord"></i>
+                    <span>DISCORD</span>
+                </a>
+                <a href="https://www.youtube.com/@Gainoir" class="social-link" target="_blank">
+                    <i class="fab fa-youtube"></i>
+                    <span>YOUTUBE</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="container">
+        <p>&copy; 2026 GAINOIR TEAM. ALL RIGHTS RESERVED.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="team.js"></script>
+</body>
+</html>
